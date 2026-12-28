@@ -8,4 +8,4 @@ I am a beginner and continuously improving my skills by learning and implementin
 
 I am currently learning this course from YouTube Channel - Hum Aur Code and learning continuously.
 
-Anyone related to this domain are free to contribute.
+Anyone related to this domain are free to contribute and participate.
